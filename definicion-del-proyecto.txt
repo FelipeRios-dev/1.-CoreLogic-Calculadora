@@ -1,0 +1,5 @@
+CoreLogic – Calculadora en PSeInt
+
+Este proyecto es una calculadora simple hecha en PSeInt que permite realizar operaciones básicas como suma, resta, multiplicación y división, además de calcular promedios y verificar si un número es par o impar. El sistema funciona a través de un menú interactivo donde el usuario elige qué operación quiere hacer.
+
+La calculadora incluye validaciones básicas, por ejemplo evitar dividir entre cero y manejar opciones incorrectas del menú. Con este proyecto se demuestra el uso de la lógica de programación, el manejo de variables, condicionales y ciclos.
